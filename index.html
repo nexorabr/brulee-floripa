@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brulée Cafeteria &amp; Doces Gourmet | Santa Monica, Florianópolis</title>
+<meta name="robots" content="noindex"><meta name="description" content="Doces finos, café e café da manhã sob o pergolado, no Santa Monica, em Florianópolis.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,500;0,700;1,500&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--tinta:#14262e;--tinta2:#1d3640;--car:#c98a2f;--cars:#7a4510;--mad:#a8662b;--creme:#f7eedc;--salv:#cfd6bd;--txt:#2a2118}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font:400 17px/1.55 "Public Sans",sans-serif;color:var(--txt);background:var(--creme);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:"Libre Bodoni",serif;font-weight:700;line-height:1.08}
+.wrap{width:min(1120px,100% - 40px);margin:0 auto}
+section{padding:72px 0}
+.kick{font:700 12px/1 "Public Sans";letter-spacing:.18em;text-transform:uppercase;margin-bottom:14px;display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;background:var(--car);color:var(--tinta);font-weight:700;text-decoration:none;border:2px solid var(--tinta);box-shadow:4px 4px 0 var(--tinta);border-radius:3px}
+.btn.mini{min-height:44px;padding:0 18px;font-size:15px;box-shadow:3px 3px 0 var(--tinta)}
+.btn.claro{border-color:var(--creme);box-shadow:4px 4px 0 var(--creme)}
+/* menu */
+.nav{position:absolute;top:0;left:0;right:0;z-index:5;padding:16px 0;color:var(--creme)}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{background:rgba(20,38,46,.82);font-family:"Libre Bodoni";font-weight:700;font-size:22px;letter-spacing:.04em;border:2px solid var(--creme);padding:5px 12px 4px}
+.logo small{display:block;font:500 8px/1.2 "Public Sans";letter-spacing:.22em;text-align:center;margin-top:2px}
+.nav .btn{min-height:42px;padding:0 16px;font-size:14px;box-shadow:none}
+/* topo */
+.topo{background:var(--tinta);color:var(--creme);padding:0;overflow:hidden}
+.topo .grid{display:grid;grid-template-columns:minmax(0,1fr)}.topo .grid>.wrap{display:contents}
+.topo .foto{order:-1;height:62vw;min-height:290px;max-height:460px;position:relative}
+.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .foto::after{content:"";position:absolute;left:0;right:0;bottom:0;height:7px;background:repeating-linear-gradient(90deg,var(--car) 0 28px,var(--tinta) 28px 40px)}
+.topo .tx{padding:36px 20px 56px}
+.topo h1{font-size:clamp(38px,10.5vw,76px);margin-bottom:18px}
+.topo h1 em{color:var(--car);font-style:italic;font-weight:500}
+.topo p{max-width:30em;opacity:.9;margin-bottom:26px;font-size:18px}
+.topo .bt{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.topo .nota{font-size:14px;opacity:.85}
+@media(min-width:900px){.topo .grid{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:min(760px,100vh)}
+.topo .foto{order:2;height:auto;max-height:none;min-height:640px}.topo .foto::after{display:none}
+.topo .tx{order:1;align-self:center;padding:130px 56px 80px max(20px,calc((100vw - 1120px)/2))}}
+/* faixa */
+.faixa{background:var(--car);color:var(--tinta);padding:20px 0}
+.faixa .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:space-between}
+.faixa b{font-family:"Libre Bodoni";font-size:30px}.faixa span{font-weight:500}
+/* vitrine */
+.vit h2,.casa h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2{font-size:clamp(32px,7.6vw,52px);margin-bottom:12px}
+.vit .kick{color:var(--cars)}.vit .sub{max-width:34em;margin-bottom:34px}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
+.card{background:#fff9ec;border:2px solid var(--tinta);border-top:10px solid var(--car);box-shadow:6px 6px 0 var(--mad);min-width:0}
+.card .ph{aspect-ratio:4/3;overflow:hidden}.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .tx{padding:20px 20px 24px}.card h3{font-size:26px;margin-bottom:8px}.card p{margin-bottom:16px}
+@media(min-width:700px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* casa */
+.casa{background:var(--salv)}
+.casa .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:30px;align-items:center}
+.casa .kick{color:var(--cars)}.casa .pic img{width:100%;aspect-ratio:4/3;object-fit:cover;border:2px solid var(--tinta);box-shadow:8px 8px 0 var(--tinta)}
+.casa p{margin-bottom:14px;max-width:32em}
+.casa .frase{font:italic 500 clamp(24px,5.6vw,36px)/1.25 "Libre Bodoni";color:var(--tinta);margin:20px 0}
+@media(min-width:900px){.casa .grid{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px}}
+/* galeria */
+.gal{background:var(--tinta);color:var(--creme)}.gal .kick{color:var(--car)}
+.gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+.gg img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1}
+.gg .l{grid-column:1/-1}.gg .l img{aspect-ratio:16/10}
+@media(min-width:900px){.gg{grid-template-columns:repeat(4,minmax(0,1fr))}.gg .l{grid-column:span 2}.gg .l img{aspect-ratio:2/1}}
+/* depoimentos */
+.dep .kick{color:var(--cars)}
+.dl{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:28px}
+.dl blockquote{background:var(--tinta);color:var(--creme);padding:28px 24px;border-radius:2px;position:relative;box-shadow:6px 6px 0 var(--car)}
+.dl blockquote::before{content:"\201C";font:700 70px/0.6 "Libre Bodoni";color:var(--car);display:block;margin-bottom:10px}
+.dl cite{display:block;margin-top:16px;font-style:normal;font-size:14px;color:var(--car);font-weight:700}
+@media(min-width:800px){.dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* pedido */
+.ped{background:var(--mad);color:#fff8ea}.ped .kick{color:var(--tinta)}
+.ped form{background:var(--creme);color:var(--txt);padding:28px 22px;border:2px solid var(--tinta);box-shadow:8px 8px 0 var(--tinta);margin-top:26px;max-width:720px}
+.ped legend{font:700 22px "Libre Bodoni";margin-bottom:12px;padding:0}
+.ped fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:18px}
+.ped fieldset label{display:flex;align-items:center;padding:10px 14px;border:2px solid var(--tinta);background:#fff9ec;font-weight:500}
+.ped fieldset label:has(input[type=checkbox]:checked){background:var(--tinta);color:var(--creme)}
+.ped label:has(:focus-visible){outline:3px solid var(--car);outline-offset:2px}
+.ped input[type=text]{border:2px solid var(--tinta);padding:10px 12px;background:#fff;margin:6px 0 16px;font:inherit}
+.ped [data-msg]{background:#efe2c6;padding:14px;margin-bottom:18px;font-size:15px;border-left:6px solid var(--car)}
+/* duvidas */
+.duv .kick{color:var(--cars)}.duv details{border-bottom:2px solid var(--tinta);padding:4px 0;max-width:760px}
+.duv summary{font:700 20px "Libre Bodoni"}.duv details p{padding:4px 0 18px}
+.duv .lista{margin-top:24px}
+/* horario */
+.hor{background:var(--tinta2);color:var(--creme);padding-bottom:150px}.hor .kick{color:var(--car)}
+.hor .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:30px}
+.hor ul{list-style:none;padding:0}.hor li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid rgba(247,238,220,.25)}
+.hor .end{font-size:19px;margin-bottom:20px}
+.hor .pic img{width:100%;aspect-ratio:4/3;object-fit:cover}
+@media(min-width:800px){.hor .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:56px}.hor{padding-bottom:80px}}
+/* fixo */
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;transform:translateY(170%);transition:transform .3s;}
+.fixo.on{transform:none}.fixo .btn{width:100%}
+@media(min-width:900px){.fixo{display:none}}
+</style></head><body>
+<header class="topo">
+ <nav class="nav"><div class="wrap"><div class="logo">BRULÉE<small>DOCERIA GOURMET</small></div><a data-btn data-botao-topo class="btn" href="https://wa.me/5548988078220?text=Oi%2C%20Brul%C3%A9e%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></div></nav>
+ <div class="grid"><div class="wrap">
+  <div class="tx"><span class="kick" data-abre="0" style="color:var(--car)">Santa Monica · Florianópolis</span>
+   <h1 data-abre="1">Doce fino, café e <em>pergolado.</em></h1>
+   <p data-abre="2">Cafeteria e doceria gourmet com vitrine cheia, café da manhã e uma casa com plantas e varanda de madeira.</p>
+   <div class="bt" data-abre="3" data-cta-topo><a data-btn class="btn" href="https://wa.me/5548988078220?text=Oi%2C%20Brul%C3%A9e%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Fazer um pedido</a><span class="nota">4,7 no Google · 468 avaliações</span></div></div>
+  <div class="foto" data-abre="4"><img src="img/hero.jpg" alt="Sanduíche na chapa com carne desfiada sobre mesa de madeira" width="1600" height="900"></div>
+ </div></div>
+</header>
+<div class="faixa"><div class="wrap"><b>4,7 ★</b><span>468 avaliações no Google</span><span>Terça a domingo · segunda fechado</span></div></div>
+<section class="vit" id="vitrine"><div class="wrap"><span class="kick">O que tem na casa</span><h2>Escolha e peça pelo WhatsApp</h2><p class="sub">Cada item abre uma conversa com a mensagem pronta. Os valores a gente passa na conversa.</p>
+<div class="cards"><article class="card" data-entra="sobe"><div class="ph"><img src="img/sanduiche.jpg" alt="Sanduíche na chapa" loading="lazy" width="900" height="700"></div><div class="tx"><h3>Sanduíche na chapa</h3><p>Pão grelhado com carne desfiada, cortado ao meio e servido no prato.</p><a data-btn class="btn mini" href="https://wa.me/5548988078220?text=Oi%2C%20Brul%C3%A9e%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20sandu%C3%ADche%20na%20chapa.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="ph"><img src="img/vitrine-esq.jpg" alt="Vitrine de doces finos" loading="lazy" width="900" height="700"></div><div class="tx"><h3>Vitrine de doces finos</h3><p>Bandejas de doces e tortinhas, uma ao lado da outra, na vitrine da casa.</p><a data-btn class="btn mini" href="https://wa.me/5548988078220?text=Oi%2C%20Brul%C3%A9e%21%20Vim%20pelo%20site%20e%20quero%20saber%20quais%20doces%20da%20vitrine%20tem%20hoje." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="ph"><img src="img/tortinha.jpg" alt="Tortinha de chocolate" loading="lazy" width="900" height="700"></div><div class="tx"><h3>Tortinha de chocolate</h3><p>Cobertura de chocolate em babados sobre a base, ao lado de um cappuccino.</p><a data-btn class="btn mini" href="https://wa.me/5548988078220?text=Oi%2C%20Brul%C3%A9e%21%20Vim%20pelo%20site%20e%20quero%20pedir%20a%20tortinha%20de%20chocolate.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="ph"><img src="img/manha.jpg" alt="Café da manhã" loading="lazy" width="900" height="700"></div><div class="tx"><h3>Café da manhã</h3><p>Croissant, ovos mexidos, torradas, manteiga e geleia, com café ao lado.</p><a data-btn class="btn mini" href="https://wa.me/5548988078220?text=Oi%2C%20Brul%C3%A9e%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20caf%C3%A9%20da%20manh%C3%A3.%20O%20que%20vem%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="ph"><img src="img/torrada.jpg" alt="Torrada com ovo" loading="lazy" width="900" height="700"></div><div class="tx"><h3>Torrada com ovo</h3><p>Torrada com ovo pochê e brotos por cima.</p><a data-btn class="btn mini" href="https://wa.me/5548988078220?text=Oi%2C%20Brul%C3%A9e%21%20Vim%20pelo%20site%20e%20quero%20pedir%20a%20torrada%20com%20ovo.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="ph"><img src="img/cafe-art.jpg" alt="Cappuccino" loading="lazy" width="900" height="700"></div><div class="tx"><h3>Cappuccino</h3><p>Café com arte no leite, servido em xícara branca.</p><a data-btn class="btn mini" href="https://wa.me/5548988078220?text=Oi%2C%20Brul%C3%A9e%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20cappuccino.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="casa"><div class="wrap grid"><div data-entra="foto"><div class="pic"><img src="img/pergolado.jpg" alt="Varanda de madeira com pergolado e luzes, na entrada da Brulée" width="1100" height="900" loading="lazy"></div></div>
+<div><span class="kick">A casa</span><h2>Uma varanda de madeira para tomar o café.</h2>
+<p>A Brulée fica na R. Dr. Agostinho Sielski, 134, no Santa Monica. Tem pergolado de madeira, vasos de plantas na calçada e mesas na varanda.</p>
+<p class="frase" data-palavras>Entrar, olhar a vitrine, escolher um doce e sentar sob o pergolado.</p>
+<p>Um cliente conta que o lugar permite cachorros no ambiente externo.</p></div></div></section>
+<section class="gal"><div class="wrap"><span class="kick">Por dentro e por fora</span><h2>Um pouco da Brulée</h2>
+<div class="gg"><div class="l" data-entra="foto"><div class="pic"><img src="img/fachada-dia.jpg" alt="Fachada da Brulée de dia, com pergolado e vasos" loading="lazy" width="1400" height="934"></div></div>
+<img src="img/vitrine-dir.jpg" alt="Vitrine com doces e tortinhas" loading="lazy" width="800" height="800">
+<img src="img/cafe-lat.jpg" alt="Cappuccino com arte no leite" loading="lazy" width="800" height="800">
+<img src="img/manha-inteira.jpg" alt="Mesa com café da manhã e cafés" loading="lazy" width="800" height="800">
+<img src="img/fachada-noite.jpg" alt="Varanda da Brulée à noite, com luzes" loading="lazy" width="800" height="800">
+<div class="l"><img src="img/vitrine.jpg" alt="Vitrine de doces finos inteira" loading="lazy" width="1400" height="1000"></div></div></div></section>
+<section class="dep"><div class="wrap"><span class="kick">No Google</span><h2>Quem deu 5 estrelas</h2>
+<div class="dl">
+<blockquote data-entra="sobe">Que descoberta incrível! Encomendei um bolo com pasta natural de pistácio, creme de limão e frutos vermelhos, e estava realmente delicioso.<cite>Rodolphe I. · no Google</cite></blockquote>
+<blockquote>A apresentação dos doces, todos feitos no local, frescos, brilhantes, é maravilhosa por sua combinação de elementos e cores.<cite>Ronaldo J. · no Google</cite></blockquote>
+<blockquote>O café estava maravilhoso e as sobremesas são dignas das melhores pâtisseries francesas.<cite>Maria S. · no Google</cite></blockquote>
+<blockquote>Ótima opção no Santa Monica. Comida boa, cardápio variado, bom atendimento.<cite>Luiz C. · no Google</cite></blockquote>
+</div></div></section>
+<section class="ped" id="pedido"><div class="wrap"><span class="kick">Monte o seu pedido</span><h2>Marque o que quer e mande.</h2><p>A mensagem sai pronta no WhatsApp da Brulée.</p>
+<form data-pedido="5548988078220" data-oi="Oi, Brulée! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="sanduíche na chapa" checked>Sanduíche na chapa</label>
+<label><input type="checkbox" value="doces da vitrine">Doces da vitrine</label>
+<label><input type="checkbox" value="tortinha de chocolate">Tortinha de chocolate</label>
+<label><input type="checkbox" value="café da manhã">Café da manhã</label>
+<label><input type="checkbox" value="torrada com ovo">Torrada com ovo</label>
+<label><input type="checkbox" value="cappuccino">Cappuccino</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Brulée! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5548988078220" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="wrap"><span class="kick">Dúvidas</span><h2>Antes de pedir</h2><div class="lista">
+<details><summary>Como faço o pedido?</summary><p>Marque os itens no formulário acima ou toque em "Pedir no WhatsApp" em qualquer item. A conversa abre com a mensagem pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>De terça a sábado, das 8h30 às 19h. Domingo, das 12h30 às 19h. Segunda a casa fica fechada.</p></details>
+<details><summary>Onde fica?</summary><p>R. Dr. Agostinho Sielski, 134, Santa Monica, Florianópolis, SC.</p></details>
+<details><summary>Dá para encomendar bolo?</summary><p>Um cliente conta que encomendou um bolo e foi bem atendido. Pergunte no WhatsApp como encomendar.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details></div></div></section>
+<section class="hor" id="horario"><div class="wrap grid"><div><span class="kick">Horário e endereço</span><h2>Venha tomar um café.</h2>
+<p class="end">R. Dr. Agostinho Sielski, 134<br>Santa Monica, Florianópolis, SC</p>
+<ul><li><span>Segunda</span><span>Fechado</span></li><li><span>Terça a sábado</span><span>8h30 às 19h</span></li><li><span>Domingo</span><span>12h30 às 19h</span></li></ul><br>
+<a data-btn class="btn claro" href="https://wa.me/5548988078220?text=Oi%2C%20Brul%C3%A9e%21%20Vim%20pelo%20site%20e%20quero%20saber%20como%20encomendar." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+<div class="pic"><img src="img/fachada-noite.jpg" alt="Entrada da Brulée à noite" loading="lazy" width="1400" height="934"></div></div></section>
+<div class="fixo" id="fixo"><a data-btn class="btn" href="https://wa.me/5548988078220?text=Oi%2C%20Brul%C3%A9e%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
